@@ -1,0 +1,7 @@
+{
+  "function": "AddRecord",
+  "Args": [
+    "r002",
+    "{\"record_id\":\"r002\",\"student_id\":\"S002\",\"name\":\"Tran Thi B\",\"gpa\":\"3.8\",\"major\":\"KinhTe\",\"department\":\"QuanLySV\",\"hash\":\"825598c7b122084c82f767f7cf54b6e160436f658141cdf12b2e2943a1a85f16\",\"algorithm\":\"sha3\"}"
+  ]
+}

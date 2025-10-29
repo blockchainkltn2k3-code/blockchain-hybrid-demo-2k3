@@ -1,0 +1,7 @@
+{
+  "function": "AddRecord",
+  "Args": [
+    "r001",
+    "{\"record_id\":\"r001\",\"student_id\":\"S001\",\"name\":\"Nguyen Van A\",\"gpa\":\"3.5\",\"major\":\"CNTT\",\"department\":\"CNTT\",\"hash\":\"21b74b835edb3e34b5feda3b4455bd6584c58761b1fe553fb17260807ad723bc\",\"algorithm\":\"sha3\"}"
+  ]
+}

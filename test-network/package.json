@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "fabric-ca-client": "^2.2.20",
+    "fabric-network": "^2.2.20",
+    "web3": "^4.16.0"
+  }
+}
